@@ -1,0 +1,13 @@
+{
+  "title": "High Pod Restart Rate",
+  "expr": "sum(rate(kube_pod_container_status_restarts_total[5m])) by (pod) > 5",
+  "for": "10m",
+  "labels": {
+    "severity": "warning",
+    "team": "PLACEHOLDER_TEAM"
+  },
+  "annotations": {
+    "summary": "Pod restart rate is high",
+    "runbook_url": "https://PLACEHOLDER_DOC/runbooks/pod-restarts"
+  }
+}

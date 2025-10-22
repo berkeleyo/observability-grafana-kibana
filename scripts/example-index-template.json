@@ -1,0 +1,33 @@
+{
+  "index_patterns": [
+    "logs-placeholder-*"
+  ],
+  "template": {
+    "settings": {
+      "number_of_shards": 1,
+      "number_of_replicas": 1
+    },
+    "mappings": {
+      "properties": {
+        "kubernetes.namespace": {
+          "type": "keyword"
+        },
+        "kubernetes.pod": {
+          "type": "keyword"
+        },
+        "kubernetes.node": {
+          "type": "keyword"
+        },
+        "message": {
+          "type": "text"
+        },
+        "@timestamp": {
+          "type": "date"
+        }
+      }
+    }
+  },
+  "_meta": {
+    "owner": "PLACEHOLDER_TEAM"
+  }
+}

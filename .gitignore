@@ -1,0 +1,42 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node / web build outputs
+node_modules/
+dist/
+build/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Editors
+.vscode/
+.idea/
+
+# Terraform / IaC caches
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Helm
+charts/*-packaged.tgz
+
+# K8s auth and context files (never commit cluster creds)
+kubeconfig*
+.kube/
+
+# Logs and local artifacts
+*.log
+logs/
+tmp/
+.secrets/
+.env*
+.envrc
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
