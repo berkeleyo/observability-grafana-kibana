@@ -1,13 +1,13 @@
-# Kubernetes Observability: Grafana & Kibana for Pods and Nodes 📊🧠
+# Kubernetes Observability: Grafana & Kibana for Pods and Nodes
 
 ![Redaction Badge](https://img.shields.io/badge/REDACTED-no%20secrets%20or%20tenants-informational)  
 > **Redaction statement:** This repository intentionally contains **no secrets, IP addresses, tenant IDs, cluster names, or organization identifiers**. Replace all `PLACEHOLDER_…` values with your own via environment variables or your secret store.
 
-This repo is a production-ready, **documentation-first** template showing how to monitor **Kubernetes pods and nodes** using **Grafana** (metrics + logs) and **Kibana** (search/analytics on logs). It replaces ad‑hoc docs and demonstrates a clean structure you can clone, adapt, and push.
+This repository is a documentation-first reference for monitoring **Kubernetes pods and nodes** using **Grafana** (metrics + logs) and **Kibana** (search/analytics on logs). It replaces ad‑hoc docs and demonstrates a clean structure you can clone, adapt, and push.
 
 ---
 
-## 🚀 Scope
+## Scope
 
 - **Metrics:** Node and pod metrics via Prometheus-compatible sources (e.g., kube-state-metrics, node-exporter). Visualized in **Grafana**.
 - **Logs:** Container and node logs shipped by **Fluent Bit** →
@@ -18,7 +18,7 @@ This repo is a production-ready, **documentation-first** template showing how to
 
 ---
 
-## 🧩 Architecture (Mermaid)
+## Architecture (Mermaid)
 
 ```mermaid
 flowchart LR
@@ -48,7 +48,7 @@ flowchart LR
 
 ---
 
-## 📁 Repo Structure
+## Repo Structure
 
 ```
 .
@@ -72,7 +72,7 @@ flowchart LR
 
 ---
 
-## 🔧 Quick Start
+## Quick Start
 
 1. Clone this repo and create a new GitHub project.
 2. Pick one log path:
@@ -86,7 +86,7 @@ flowchart LR
 
 ---
 
-## 🔄 Lifecycle Stages
+## Lifecycle Stages
 
 - **Plan** → **Build** → **Validate** → **Cutover** → **Operate** → **Backup** → **Improve**
 
@@ -94,7 +94,7 @@ Each stage has concrete checklists in `docs/` and executable helpers in `scripts
 
 ---
 
-## ✅ Standards & Redaction
+## Standards & Redaction
 
 - No identifiers: cluster names, domains, IPs, tenant IDs, org names.
 - All examples use `PLACEHOLDER_…`, never real values.
